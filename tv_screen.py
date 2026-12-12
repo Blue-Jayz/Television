@@ -30,11 +30,26 @@ class Ui_Screen(object):
         self.feedbackLabel.setStyleSheet("color: rgb(0, 255, 0); background-color: rgba(0, 0, 0, 150); padding: 5px; border-radius: 10px;")
         self.feedbackLabel.setAlignment(QtCore.Qt.AlignmentFlag.AlignCenter)
         self.feedbackLabel.setObjectName("feedbackLabel")
+        self.volumeBar = QtWidgets.QProgressBar(parent=Screen)
+        self.volumeBar.setGeometry(QtCore.QRect(30, 340, 380, 30))
+        self.volumeBar.setStyleSheet("QProgressBar {\n"
+"    background-color: rgba(0, 0, 0, 150);\n"
+"    border: 2px solid #555555;\n"
+"    border-radius: 10px;\n"
+"}\n"
+"QProgressBar::chunk {\n"
+"    background-color: rgb(0, 255, 0);\n"
+"    border-radius: 8px;\n"
+"}")
+        self.volumeBar.setMaximum(10)
+        self.volumeBar.setProperty("value", 0)
+        self.volumeBar.setTextVisible(False)
+        self.volumeBar.setObjectName("volumeBar")
 
         self.retranslateUi(Screen)
         QtCore.QMetaObject.connectSlotsByName(Screen)
 
     def retranslateUi(self, Screen):
         _translate = QtCore.QCoreApplication.translate
-        Screen.setWindowTitle(_translate("Screen", "Form"))
+        Screen.setWindowTitle(_translate("Screen", "Television"))
         self.feedbackLabel.setText(_translate("Screen", "Vol 1"))
