@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>Form</string>
+   <string>Remote</string>
   </property>
   <property name="styleSheet">
    <string notr="true">background-color: #2C2F33; color: white;</string>
@@ -87,7 +87,7 @@
     <string>^</string>
    </property>
   </widget>
-  <widget class="QPushButton" name="channelUpButton_2">
+  <widget class="QPushButton" name="channelDownButton">
    <property name="geometry">
     <rect>
      <x>160</x>

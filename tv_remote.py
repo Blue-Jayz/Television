@@ -31,9 +31,9 @@ class Ui_Remote(object):
         self.channelUpButton = QtWidgets.QPushButton(parent=Remote)
         self.channelUpButton.setGeometry(QtCore.QRect(160, 130, 50, 50))
         self.channelUpButton.setObjectName("channelUpButton")
-        self.channelUpButton_2 = QtWidgets.QPushButton(parent=Remote)
-        self.channelUpButton_2.setGeometry(QtCore.QRect(160, 190, 50, 50))
-        self.channelUpButton_2.setObjectName("channelUpButton_2")
+        self.channelDownButton = QtWidgets.QPushButton(parent=Remote)
+        self.channelDownButton.setGeometry(QtCore.QRect(160, 190, 50, 50))
+        self.channelDownButton.setObjectName("channelDownButton")
         self.channelInput = QtWidgets.QLineEdit(parent=Remote)
         self.channelInput.setGeometry(QtCore.QRect(40, 270, 80, 30))
         self.channelInput.setAlignment(QtCore.Qt.AlignmentFlag.AlignLeading|QtCore.Qt.AlignmentFlag.AlignLeft|QtCore.Qt.AlignmentFlag.AlignVCenter)
@@ -51,13 +51,13 @@ class Ui_Remote(object):
 
     def retranslateUi(self, Remote):
         _translate = QtCore.QCoreApplication.translate
-        Remote.setWindowTitle(_translate("Remote", "Form"))
+        Remote.setWindowTitle(_translate("Remote", "Remote"))
         self.powerButton.setText(_translate("Remote", "Power"))
         self.muteButton.setText(_translate("Remote", "Mute"))
         self.volumeUpButton.setText(_translate("Remote", "+"))
         self.volumeDownButton.setText(_translate("Remote", "-"))
         self.channelUpButton.setText(_translate("Remote", "^"))
-        self.channelUpButton_2.setText(_translate("Remote", "v"))
+        self.channelDownButton.setText(_translate("Remote", "v"))
         self.channelInput.setPlaceholderText(_translate("Remote", "Jump Ch"))
         self.jumpButton.setText(_translate("Remote", "GO"))
         self.errorLabel.setText(_translate("Remote", "TextLabel"))

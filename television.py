@@ -3,9 +3,9 @@ class Television:
     A class representing a television with power, volume, and channel controls.
     """
     MIN_VOLUME = 0
-    MAX_VOLUME = 2
+    MAX_VOLUME = 100
     MIN_CHANNEL = 0
-    MAX_CHANNEL = 3
+    MAX_CHANNEL = 5
 
     def __init__(self):
         """
@@ -44,7 +44,7 @@ class Television:
         """Increases the television volume by one and unmutes stops at MAX_VOLUME."""
         if self.__status:
             self.__muted = False
-            self.__volume += 1
+            self.__volume += 5
             if self.__volume > self.MAX_VOLUME:
                 self.__volume = self.MAX_VOLUME
 
@@ -52,7 +52,7 @@ class Television:
         """Decreases the volume by one and unmutes stops at MIN_VOLUME."""
         if self.__status:
             self.__muted = False
-            self.__volume -= 1
+            self.__volume -= 5
             if self.__volume < self.MIN_VOLUME:
                 self.__volume = self.MIN_VOLUME
 
@@ -72,6 +72,10 @@ class Television:
     def get_status(self):
         """Returns TV on or off."""
         return self.__status
+
+    def get_muted(self):
+        """Returns whether or not the television is muted."""
+        return self.__muted
 
     def get_volume(self):
         """Returns what the volume level also considers if muted."""
