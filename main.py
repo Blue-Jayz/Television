@@ -2,7 +2,7 @@ from PyQt6.QtWidgets import QApplication
 from logic import Logic
 
 
-def main() -> None:
+def main():
     #makes application show windows
     application = QApplication([])
 
